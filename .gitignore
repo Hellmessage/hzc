@@ -1,0 +1,6 @@
+target/
+build/
+Cargo.lock.bak
+*.swp
+.DS_Store
+.vscode/

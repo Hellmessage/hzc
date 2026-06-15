@@ -1,0 +1,27 @@
+[package]
+name = "hzc-core"
+description = "基于 aplib 二开的压缩器"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+keywords = ["compression", "lz77", "hzc", "no-std"]
+categories = ["compression", "no-std"]
+
+[features]
+default = ["std"]
+std = ["alloc"]
+alloc = []
+# Default parser is v2 optimal (requires `alloc`). The two feature flags below
+# select alternative parsers; they're mutually exclusive with each other but
+# either composes with `alloc`/`std`. Bitstream is identical across all three.
+#
+# `lazy-parsing`  — v1 lazy parser; faster than optimal, ~1% worse ratio.
+# `legacy-greedy` — v0 greedy parser; fastest, ~2% worse ratio than optimal.
+lazy-parsing = []
+legacy-greedy = []
+
+[lints.rust]
+unsafe_code = "forbid"

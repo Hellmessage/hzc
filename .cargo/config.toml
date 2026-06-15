@@ -1,0 +1,3 @@
+# 将 cargo 产物落到根目录 build/,符合根 CLAUDE.md「单一产物来源,产物入根目录 build/」[P1] 约束。
+[build]
+target-dir = "build"

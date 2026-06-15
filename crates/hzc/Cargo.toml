@@ -1,0 +1,22 @@
+[package]
+name = "hzc"
+description = "Command-line packer/unpacker for the aPLib format"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "hzc"
+path = "src/main.rs"
+
+[dependencies]
+hzc-core = { path = "../hzc-core" }
+argon2 = "0.5"
+chacha20poly1305 = "0.10"
+rand = "0.10.1"
+
+[lints.rust]
+unsafe_code = "forbid"
